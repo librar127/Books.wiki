@@ -3,10 +3,10 @@ This is Fractal's Life skill course as part of annual learning program. I plan t
 # How to be an effective Team Member
 ## The Power of positive attitude
 ### Adopting a positive mindset
-* 1. 1. 1. * Focus on positive things instead highlighting the negatives
-* 1. 1. 1. * Accept mistakes, learn from them not only from yours but other, and move on.
-* 1. 1. 1. * Don't emphasize on the mistake and blame someone rather find the ways to improve / correct it as a team
-* 1. 1. 1. * Have positivity into practice and you will see the benifits
+1. Focus on positive things instead highlighting the negatives
+1. Accept mistakes, learn from them not only from yours but other, and move on.
+1. Don't emphasize on the mistake and blame someone rather find the ways to improve / correct it as a team
+1. Have positivity into practice and you will see the benifits
 ### Proactive Team Member
 * Don't wait for to do list or someone ask you to do; rather than think about it and work upon it.
 * Thinkers and communicative
